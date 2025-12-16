@@ -1,6 +1,6 @@
 # Purrrsona - Cat Analytics
 
-![alt text](image.png)
+<img width="2932" height="1772" alt="image" src="https://github.com/user-attachments/assets/02ce28cb-e2cc-4028-98a0-97f1b24fbcd7" />
 
 Purrrsona is a data analytics project that explores **feline personality traits** using unsupervised machine learning.
 
